@@ -1,21 +1,23 @@
 const jobs = [
-  { co: '诚拾瓜子', role: '品牌经理', date: '2025.03 — 2026.06', items: [
-    ['活动策划与执行', '统筹小红书/抖音/B站/快手内容矩阵，主导纪实叙事内容体系。主导与电影《海底沙漠》联名路演，覆盖 10+ 城市、累计观众 3000+，推动品牌合作 5+。'],
-    ['品牌定位与策略', '基于市场与竞品判断目标人群、定位与对标，明确销售策略方向；对外部销售运营团队提要求并跟进，季度内完成 2 次品牌定位梳理与策略校准。'],
-    ['产品 0→1 与供应链', '市场调研、差异化定义、包装视觉规范，对接工厂完成打样、试产到量产，搭建基础 SOP，累计推动 4 款新品落地、上架 6+ SKU。'],
-    ['数据与团队', '用 Python 爬虫抓取品类与竞品数据，搭建营收预测模型支撑定价；招聘并管理文案、运营、视频、客服团队，规模稳定在 8 人+。']
+  { co: 'Chengshi Seeds', role: 'Brand Manager — Supply Chain & Commercial Operations', date: '2025.03 — 2026.06', items: [
+    ['Sourcing & Suppliers', 'On-site visits to raw-material origins; verified quality, capacity and cost structure. Benchmarked competitor factories in person and ran supply and cost-risk assessments before committing to a product.'],
+    ['Production & SOP', 'Owned the factory-side chain: packaging specification, sampling, trial runs, mass production supervision, and the production / QC SOPs that made the line repeatable. 4 products, 6+ SKUs to shelf.'],
+    ['Logistics & Inventory', 'Inspected and set up warehousing, negotiated logistics partners, and built the inventory flow from production line to sales channel, including replenishment and delivery planning.'],
+    ['Commercial Chain', 'Built pricing and revenue-forecast models from Python-crawled category and competitor data (SQL); defined sales strategy and issued requirements to the external sales and operations team.'],
+    ['PR & Partnerships', 'Led partner meetings and press interviews, negotiated the film co-branding deal, and handled venue BD, film-crew liaison and public-facing communication risk control.'],
+    ['Roadshow Operations', 'Floor director and host for a 10+ city co-branded roadshow: stock, materials, crew and venue sign-off across cities. 3000+ on-site audience, 5+ brand partners, offline-to-online traffic conversion.']
   ]},
-  { co: '重庆字节跳动', role: '抖音运营（内容评估与策略）', date: '2023.10 — 2024.12', items: [
-    ['用户拆解', '基于平台大数据拆解用户画像，针对知识服务品类做定制化内容分发与互动策略，按人群偏好调整选题和节奏。'],
-    ['策略共建', '协同算法团队建立内容评估模型，针对 50+ 核心品类迭代内容生产，用户互动率提升 27%，目标客群观看时长增长 13%。'],
-    ['合规与公关风险', '做平台运营规则压力测试与合规优化，针对公关风险建立标准化审核与传播 SOP，推动 10+ 项规则成功转型。']
+  { co: 'ByteDance · Chongqing', role: 'Content Evaluation & Strategy (Douyin)', date: '2023.10 — 2024.12', items: [
+    ['Platform Rules & Risk', 'Stress-tested platform rules, built PR-risk review and communication SOPs, and migrated 10+ rules into new standards — governance work that shaped how content reached the public.'],
+    ['Strategy & Metrics', 'Co-built content evaluation models with algorithm teams across 50+ core categories: user interaction +27%, target-audience watch time +13%.'],
+    ['Audience & Distribution', 'Segmented knowledge-service audiences from platform data and tuned content production and distribution by cohort preference.']
   ]},
-  { co: '华龙网集团', role: '记者 / 实习生', date: '2023.01 — 2023.03', items: [
-    ['现场采编', '以纪实摄影与深度叙事为底色，完成 15+ 优质内容交付，把采访素材转化成可传播的图文内容。'],
-    ['内容交付', '参与选题策划到成稿发布全流程，配合编辑多轮修改与事实核对，在日时效压力下稳定产出。']
+  { co: 'Hualong News Group', role: 'Reporter / Intern', date: '2023.01 — 2023.03', items: [
+    ['Field Reporting', 'On-site documentary reporting: 15+ pieces delivered from interview to publishable story, with facts checked at the source.'],
+    ['Editorial Delivery', 'Full cycle from pitch to publication under daily deadlines, with multi-round editing and verification.']
   ]}
 ];
-const chips = ['品牌定位','活动策划','路演执行','联名合作','商务谈判','公关风控','内容矩阵','团队管理','Python','SQL','AI Workflow / Agent','Photoshop','Premiere','Midjourney','ChatGPT','Excel','纪实摄影','文案撰写'];
+const chips = ['Sourcing','Supplier Audit','Cost & Risk','Production SOP','Quality Control','Packaging Dev','Warehousing','Logistics Setup','Inventory Flow','Pricing Model','Revenue Forecast','Channel Ops','Partner BD','PR & Media','Event Logistics','Roadshow Ops','Risk Control','Python / SQL','AI Workflow','Photography'];
 
 // render jobs
 const jw = document.getElementById('jobs');
@@ -31,7 +33,7 @@ jobs.forEach((j, i) => {
 document.getElementById('chips').innerHTML = chips.map((c, i) => `<span class="chip${i % 3 === 1 ? ' dark' : ''}">${c}</span>`).join('');
 
 // marquee
-const words = ['Brand Building', '品牌传播', 'Event Planning', '活动策划', 'Co-Branding', '内容策略'];
+const words = ['Supply Chain', 'Sourcing', 'Production SOP', 'Logistics & Inventory', 'PR & Partnerships', 'Go-to-Market', 'China Operations', 'Roadshow Ops'];
 const unit = words.map((w, i) => `<span>${i % 2 ? `<i>${w}</i>` : w} ✦</span>`).join('');
 document.getElementById('mq').innerHTML = unit + unit;
 
